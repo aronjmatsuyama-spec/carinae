@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+demo_output/
+carinae_data/
+runs/
+dataset/
+models/
+*_imx_model/
+*.pt
