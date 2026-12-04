@@ -1,0 +1,22 @@
+{
+  "time": "0027.3s",
+  "label": "yhv_yellow_head",
+  "explanation": "Yellow, swollen head region: possible Yellow Head Disease",
+  "frames_with_sign": 12,
+  "window_frames": 30,
+  "max_confidence": 0.8071556360991432,
+  "boxes": [
+    {
+      "box_xywh": [
+        1054,
+        411,
+        228,
+        86
+      ],
+      "score": 0.807
+    }
+  ],
+  "shrimp_in_view": 6,
+  "healthy_in_view": 4,
+  "image": "0027.3s_yhv_yellow_head.jpg"
+}

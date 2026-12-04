@@ -1,0 +1,13 @@
+# Ultralytics dataset config. Images and YOLO-format labels live under dataset/.
+# Split by video clip, not by frame, so near-duplicate frames never cross splits.
+path: dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: healthy_shrimp
+  1: wssv_white_spot
+  2: yhv_yellow_head
+  3: tsv_red_tail
+  4: melanized_lesion

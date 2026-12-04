@@ -1,0 +1,15 @@
+# Start Carinae on boot:  sudo cp carinae.service /etc/systemd/system/
+#                         sudo systemctl enable --now carinae
+[Unit]
+Description=Carinae shrimp disease detector
+After=multi-user.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/carinae
+ExecStart=/usr/bin/python3 /home/pi/carinae/carinae_detect.py --model models/network.rpk --labels models/labels.txt --gpio-pin 17
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,22 @@
+{
+  "time": "0016.3s",
+  "label": "wssv_white_spot",
+  "explanation": "White spots on shell: possible White Spot Syndrome",
+  "frames_with_sign": 12,
+  "window_frames": 30,
+  "max_confidence": 0.7043899426337886,
+  "boxes": [
+    {
+      "box_xywh": [
+        -1,
+        227,
+        230,
+        100
+      ],
+      "score": 0.704
+    }
+  ],
+  "shrimp_in_view": 5,
+  "healthy_in_view": 4,
+  "image": "0016.3s_wssv_white_spot.jpg"
+}
